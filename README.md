@@ -19,33 +19,7 @@ Aplikasi web progresif (PWA) untuk **checklist harian** dan **hafalan kosakata B
 - Ringkasan statistik hafalan real-time
 - Filter per level (N5/N4) atau per kategori
 
-## 🚀 Deploy ke GitHub Pages
-
-### Langkah 1 — Buat Repository
-1. Buka [github.com/sannbi007](https://github.com/sannbi007)
-2. Klik **New repository**
-3. Nama: `listku` (atau nama apa pun)
-4. Pilih **Public**, lalu klik **Create repository**
-
-### Langkah 2 — Upload File
-Upload 3 file ini ke repository:
-- `index.html`
-- `manifest.json`
-- `README.md`
-
-Bisa via tombol **"Add file → Upload files"** di halaman repository.
-
-### Langkah 3 — Aktifkan GitHub Pages
-1. Masuk ke **Settings** repository
-2. Klik **Pages** di sidebar kiri
-3. Pada **Source**, pilih branch `main`, folder `/ (root)`
-4. Klik **Save**
-5. Tunggu 1–2 menit, lalu buka URL:
-   ```
-   https://sannbi007.github.io/listku/
-   ```
-
-### Langkah 4 — Pasang sebagai Aplikasi (PWA)
+ Pasang sebagai Aplikasi (PWA)
 **Android (Chrome):**
 Buka URL → ketuk ikon menu (⋮) → **"Add to Home Screen"** → Instal
 
@@ -54,15 +28,6 @@ Buka URL → ketuk ikon Share → **"Add to Home Screen"** → Add
 
 **Komputer (Chrome/Edge):**
 Buka URL → klik ikon instal di address bar → Instal
-
-## 📂 Struktur File
-
-```
-listku/
-├── index.html      ← Aplikasi utama (semua kode ada di sini)
-├── manifest.json   ← Konfigurasi PWA
-└── README.md       ← Panduan ini
-```
 
 ## 🗂 Kosakata Bawaan
 
